@@ -1,0 +1,7 @@
+## Ignorar archivos temporales y resultados de compilación de Visual Studio
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
